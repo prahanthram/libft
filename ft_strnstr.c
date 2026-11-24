@@ -12,14 +12,28 @@
 
 char *strnstr(const char *big, const char *little, size_t len)
 {
-	int	i;
+	int i;
+	int j;
+	int k;
 
 	i = 0;
+	j = 0;
+	k = ft_strlen(little);
+
 	while (big[i] != '\0' && i < len)
 	{
-		if(big[i] == little[i])
+		while (little[j] != '\0')
 		{
-			
+			if (big[i + j] != little[j])
+			{
+				break;
+			}
 		}
+		if (little[j] == '\0')
+		{
+			return (big + i);
+		}
+		i++;
 	}
+	return (NULL);
 }
