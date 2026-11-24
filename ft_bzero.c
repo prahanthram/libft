@@ -3,18 +3,20 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:49:31 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/21 15:53:31 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/24 19:44:28 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 void	*ft_bzero(void *s, int c, int n)
 {
 	int	i;
+	char	*a;
 
 	i = 0;
+	a = (char *) s;
 	while (i < n)
 	{
 		s[i] = 0;

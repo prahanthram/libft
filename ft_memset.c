@@ -6,17 +6,16 @@
 /*   By: psubbiah <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 16:16:57 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/21 17:01:38 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/24 14:59:30 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 void	*ft_memset(void *s, int c, int n)
 {
-	char *newptr;
+	int		i;
+	char	*newptr;
 
 	newptr = (char *)s;
-	int	i;
-
 	i = 0;
 	while (i < n)
 	{

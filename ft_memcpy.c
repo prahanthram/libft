@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 15:49:44 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/21 15:55:13 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/24 20:04:57 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	*memcpy(void *dest, const void *src, size_t n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	int	i;
-
+	
 	i = 0;
 	while (i < n)
 	{
