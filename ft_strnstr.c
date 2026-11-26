@@ -6,20 +6,19 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 19:47:57 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/24 20:02:31 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:50:29 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char *strnstr(const char *big, const char *little, size_t len)
+char	*strnstr(const char *big, const char *little, size_t len)
 {
 	int	i;
 
 	i = 0;
 	while (big[i] != '\0' && i < len)
 	{
-		if(big[i] == little[i])
+		if (big[i] == little[i])
 		{
-			
 		}
 	}
 }
