@@ -10,15 +10,18 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-char	*strdup(const char *s)
+#include "libft.h"
+#include <stdlib.h>
+
+char	*ft_strdup(const char *s)
 {
 	int		i;
-	int		strlen;
+	int		len;
 	char	*dup;
 
 	i = 0;
-	strlen = ft_strlen(s);
-	dup = malloc(strlen + 1);
+	len = ft_strlen(s);
+	dup = malloc(len + 1);
 	while (s[i] != '\0')
 	{
 		dup[i] = s[i];

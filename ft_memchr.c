@@ -10,10 +10,12 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	int			i;
-	int			j;
+	size_t		i;
+	size_t		j;
 	const char	*a1;
 
 	i = ft_strlen(s);
@@ -23,7 +25,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	{
 		if (a1[i] == c)
 		{
-			return (a1 + i);
+			return ((void *)(a1 + i));
 		}
 		i++;
 	}

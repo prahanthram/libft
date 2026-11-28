@@ -3,23 +3,25 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 17:49:31 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/26 18:47:45 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/28 16:10:16 by prahan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	*ft_bzero(void *s, int c, int n)
+#include "libft.h"
+
+void	ft_bzero(void *s, size_t n)
 {
-	int		i;
+	size_t	i;
 	char	*a;
 
 	i = 0;
 	a = (char *)s;
 	while (i < n)
 	{
-		s[i] = 0;
+		a[i] = 0;
+		i++;
 	}
-	return (s);
 }

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 21:18:52 by prahanth          #+#    #+#             */
-/*   Updated: 2026/11/26 18:59:01 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/28 16:06:33 by prahan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ int	ft_atoi(char *str)
 	sign = 1;
 	i = 0;
 	res = 0;
-	while (str[i] == ' ' || str[i] >= 9 && str[i] <= 13)
+	while (str[i] == ' ' || (str[i] >= 9 && str[i] <= 13))
 	{
 		i++;
 	}

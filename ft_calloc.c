@@ -10,18 +10,22 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-void	*calloc(size_t nmemb, size_t size)
+#include "libft.h"
+#include <stdlib.h>
+
+void	*ft_calloc(size_t nmemb, size_t size)
 {
-	int		i;
+	size_t	i;
 	char	*a;
 
 	i = 0;
-	a = malloc(nmeb + 1, size);
-	while (i < nmeb)
+	a = malloc(nmemb * size);
+	if (a == NULL)
+		return (NULL);
+	while (i < nmemb * size)
 	{
 		a[i] = 0;
 		i++;
 	}
-	a[i] = '\0';
 	return (a);
 }

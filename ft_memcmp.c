@@ -10,9 +10,11 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	int			j;
+	size_t		j;
 	const char	*a1;
 	const char	*a2;
 
@@ -35,4 +37,5 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 		}
 		j++;
 	}
+	return (0);
 }
