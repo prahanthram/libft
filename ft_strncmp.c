@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 19:20:01 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/24 19:34:32 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/29 15:08:31 by prahan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,22 +14,18 @@
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	size_t	i;
+	size_t			i;
+	unsigned char	*a;
+	unsigned char	*b;
 
 	i = 0;
-	while (s1[i] != '\0' && i < n && s2[i] != '\0')
+	a = (unsigned char *)s1;
+	b = (unsigned char *)s2;
+	while (i < n && (a[i] != '\0' || b[i] != '\0'))
 	{
-		if (s1[i] < s2[i])
+		if (a[i] != b[i])
 		{
-			return (s1 - s2);
-		}
-		if (s1[i] > s2[i])
-		{
-			return (s1 - s2);
-		}
-		else
-		{
-			return (0);
+			return (a[i] - b[i]);
 		}
 		i++;
 	}

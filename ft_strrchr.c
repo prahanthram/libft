@@ -17,11 +17,11 @@ char	*ft_strrchr(const char *s, int c)
 	int	l;
 
 	l = ft_strlen(s);
-	while (l > 0)
+	while (l >= 0)
 	{
-		if (s[l - 1] == c)
+		if (s[l] == (char)c)
 		{
-			return ((char *)(s + (l - 1)));
+			return ((char *)(s + l));
 		}
 		l--;
 	}

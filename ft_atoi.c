@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_atoi(char *str)
+int	ft_atoi(const char *str)
 {
 	int	i;
 	int	sign;
@@ -23,9 +23,12 @@ int	ft_atoi(char *str)
 	{
 		i++;
 	}
-	if (str[i] == '-')
+	if (str[i] == '-' || str[i] == '+')
 	{
-		sign *= -1;
+		if (str[i] == '-')
+		{
+			sign = -1;
+		}
 		i++;
 	}
 	while (str[i] >= '0' && str[i] <= '9')

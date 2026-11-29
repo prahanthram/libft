@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_calloc.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 18:12:34 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/26 20:20:32 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/11/29 15:06:41 by prahan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,12 +17,16 @@ void	*ft_calloc(size_t nmemb, size_t size)
 {
 	size_t	i;
 	char	*a;
+	size_t	lenth;
 
 	i = 0;
-	a = malloc(nmemb * size);
+	lenth = nmemb * size;
+	a = malloc(lenth);
 	if (a == NULL)
+	{
 		return (NULL);
-	while (i < nmemb * size)
+	}
+	while (i < lenth)
 	{
 		a[i] = 0;
 		i++;
