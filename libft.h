@@ -38,5 +38,9 @@ char	*ft_strnstr(const char *big, const char *little, size_t len);
 char	*ft_strrchr(const char *s, int c);
 int		ft_tolower(int c);
 int		ft_toupper(int c);
-
+typedef struct s_list
+{
+	void *content;
+	struct s_list *next;
+} t_list;
 #endif
