@@ -1,33 +1,36 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strtrim.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/03 14:53:28 by psubbiah          #+#    #+#             */
+/*   Updated: 2026/12/03 14:53:29 by psubbiah         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 #include <stdlib.h>
 
-char *ft_strtrim(char const *s1, char const *set)
+char	*ft_strtrim(char const *s1, char const *set)
 {
-    char *a1;
-    size_t i;
-    size_t setindex;
+	size_t	start;
+	size_t	end;
 
-    i = 0;
-    if (s1[i] != '\0' && set[0] != '\0'  && ft_strlen(set) < ft_strlen(s1))
-    {
-        setindex = ft_strnstr(s1, set, ft_strlen(set));
-        if (setindex == 0)
-        {
-            a1 = ft_memcpy(a1, s1 + ft_strlen(set), ft_strlen(s1) - ft_strlen(set));
-            return (a1);
-        }
-        else if (setindex == (ft_strlen(s1) - ft_strlen(set)))
-        {
-            a1 = ft_memcpy(a1, s1, ft_strlen(s1) - ft_strlen(set));
-            return (a1);
-        }
-        else
-        {
-            a1 = ft_memcpy(a1, s1, setindex-1);
-            a1 = ft_strjoin(a1, (s1 + setindex + ft_strlen(set)))
-            return (a1);
-        }
-        
-    }
-    return (NULL);
+	if (!s1 || !set)
+	{
+		return (NULL);
+	}
+	start = 0;
+	end = ft_strlen(s1);
+	while (s1[start] != '\0' && ft_strchr(set, s1[start]))
+	{
+		start++;
+	}
+	while (end > start && ft_strchr(set, s1[end - 1]))
+	{
+		end--;
+	}
+	return (ft_substr(s1, start, end - start));
 }

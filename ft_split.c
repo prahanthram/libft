@@ -13,38 +13,77 @@
 #include "libft.h"
 #include <stdlib.h>
 
-char **ft_split(char const *s, char c)
+static int	count_words(char const *s, char c)
 {
-    char **a;
-    size_t last;
-    size_t count;
+	int	i;
+	int	count;
 
-    a = NULL;
-    last = 0;
-    count = 0;
+	i = 0;
+	count = 0;
+	while (s[i] != '\0')
+	{
+		if (s[i] != c && (i == 0 || s[i - 1] == c))
+		{
+			count++;
+		}
+		i++;
+	}
+	return (count);
+}
 
-    {
-        i = ft_strnstr(s, c);
-        if(i == NULL)
-        {
-            //if i is NULL, then c is not part of remaining s
-            a = realloc(count + 1 * sizeof(char *));
-            if (!a)
-            {
-                return (NULL);
-            }
-            a[count] = &s;
-            return (a);
-        }
-        else
-        {
-            //we know i was found now so we need to copy the string from last to (i -1)
-            //we put the reference of the strcopy 'a' (reallocate first)
-            //we have to swap last: that means that last is now i. 
-            //we have to continue with remaining substring
-            a = realloc(count + 1 * sizeof(char *));
-            
-        }
-    }
-    
+static void	free_all(char **a, int count)
+{
+	while (count > 0)
+	{
+		count--;
+		free(a[count]);
+	}
+	free(a);
+}
+
+static int	fill(char **a, char const *s, char c)
+{
+	int	i;
+	int	start;
+	int	count;
+
+	i = 0;
+	count = 0;
+	while (s[i] != '\0')
+	{
+		while (s[i] == c)
+			i++;
+		start = i;
+		while (s[i] != '\0' && s[i] != c)
+			i++;
+		if (i > start)
+		{
+			a[count] = ft_substr(s, start, i - start);
+			if (!a[count])
+				return (free_all(a, count), 0);
+			count++;
+		}
+	}
+	a[count] = NULL;
+	return (1);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	char	**a;
+
+	if (!s)
+	{
+		return (NULL);
+	}
+	a = malloc(sizeof(char *) * (count_words(s, c) + 1));
+	if (!a)
+	{
+		return (NULL);
+	}
+	if (!fill(a, s, c))
+	{
+		return (NULL);
+	}
+	return (a);
 }

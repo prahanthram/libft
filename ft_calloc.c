@@ -20,6 +20,10 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	size_t	lenth;
 
 	i = 0;
+	if (size != 0 && nmemb > ((size_t)-1) / size)
+	{
+		return (NULL);
+	}
 	lenth = nmemb * size;
 	a = malloc(lenth);
 	if (a == NULL)

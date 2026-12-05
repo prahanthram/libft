@@ -1,30 +1,34 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strjoin.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/03 14:53:28 by psubbiah          #+#    #+#             */
+/*   Updated: 2026/12/03 14:53:29 by psubbiah         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 #include <stdlib.h>
 
-char *ft_strjoin(char const *s1, char const *s2)
+char	*ft_strjoin(char const *s1, char const *s2)
 {
-    size_t  i;
-    size_t  j;
-    char* newstr;
+	size_t	len;
+	char	*newstr;
 
-    i = 0;
-    if (ft_strlen(s1) && ft_strlen(s2))
-    {
-        newstr = malloc(sizeof(char) * ft_strlen(s1) + ft_strlen(s2) + 1);
-        while (i < (ft_strlen(s1)))
-        {
-            newstr[i] = s1[i];
-            i++;
-        }
-        j = 0;
-        while (j < (ft_strlen(s2)))
-        {
-            newstr[i] = s2[j];
-            i++;
-            j++;
-        }
-        newstr[i] = '\0';
-        return (newstr);
-    }
-    return (NULL);
+	if (!s1 || !s2)
+	{
+		return (NULL);
+	}
+	len = ft_strlen(s1) + ft_strlen(s2) + 1;
+	newstr = malloc(sizeof(char) * len);
+	if (!newstr)
+	{
+		return (NULL);
+	}
+	ft_strlcpy(newstr, s1, len);
+	ft_strlcat(newstr, s2, len);
+	return (newstr);
 }

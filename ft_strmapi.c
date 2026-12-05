@@ -13,13 +13,17 @@
 #include "libft.h"
 #include <stdlib.h>
 
-char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	int	i;
-	char *result;
+	unsigned int	i;
+	char			*result;
 
 	i = 0;
-	result = malloc(sizeof(char)* ft_strlen(s));
+	if (!s || !f)
+	{
+		return (NULL);
+	}
+	result = malloc(sizeof(char) * (ft_strlen(s) + 1));
 	if (!result)
 	{
 		return (NULL);
@@ -30,9 +34,5 @@ char *ft_strmapi(char const *s, char (*f)(unsigned int, char))
 		i++;
 	}
 	result[i] = '\0';
-	if (result[0] == '\0')
-	{
-		return (NULL);
-	}
 	return (result);
 }

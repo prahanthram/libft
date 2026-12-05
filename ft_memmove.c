@@ -11,32 +11,29 @@
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	size_t		i;
 	char		*d;
 	const char	*s;
-	char		*temp;
 
-	i = 0;
 	d = (char *)dest;
 	s = (const char *)src;
-	temp = malloc(n);
-	if (temp == NULL)
-		return (NULL);
-	while (i < n)
+	if (d > s)
 	{
-		temp[i] = s[i];
-		i++;
+		while (n > 0)
+		{
+			n--;
+			d[n] = s[n];
+		}
+		return (dest);
 	}
 	i = 0;
 	while (i < n)
 	{
-		d[i] = temp[i];
+		d[i] = s[i];
 		i++;
 	}
-	free(temp);
 	return (dest);
 }

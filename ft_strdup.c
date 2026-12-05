@@ -22,6 +22,10 @@ char	*ft_strdup(const char *s)
 	i = 0;
 	len = ft_strlen(s);
 	dup = malloc(len + 1);
+	if (dup == NULL)
+	{
+		return (NULL);
+	}
 	while (s[i] != '\0')
 	{
 		dup[i] = s[i];

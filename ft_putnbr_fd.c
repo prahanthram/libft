@@ -10,14 +10,18 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <unistd.h>
 #include "libft.h"
 #include <stdlib.h>
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	char *c;
+	char	*c;
 
 	c = ft_itoa(n);
+	if (!c)
+	{
+		return ;
+	}
 	ft_putstr_fd(c, fd);
+	free(c);
 }

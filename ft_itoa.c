@@ -13,36 +13,48 @@
 #include "libft.h"
 #include <stdlib.h>
 
-int numofDig(int n)
+static int	num_of_dig(long n)
 {
 	int	count;
-	while(n != 0)
+
+	count = 0;
+	if (n <= 0)
 	{
-		n = n // 10;
-		count += 1;
+		count = 1;
+	}
+	while (n != 0)
+	{
+		n = n / 10;
+		count++;
 	}
 	return (count);
 }
+
 char	*ft_itoa(int n)
 {
-	size_t	i;
-	size_t	a;
-	char *s;
+	int		i;
+	int		len;
+	long	num;
+	char	*s;
 
-	a = numofDig(n);
-	s = malloc(sizeof(char)*(a + 1));
-	i = a - 1;
-	if(n < 0)
+	num = n;
+	len = num_of_dig(num);
+	s = malloc(sizeof(char) * (len + 1));
+	if (!s)
+		return (NULL);
+	i = len - 1;
+	if (num < 0)
 	{
-		n *= -1;
+		num *= -1;
 		s[0] = '-';
 	}
-	while (n != 0 && i > 0)
+	if (num == 0)
+		s[0] = '0';
+	while (num != 0)
 	{
-		s[i - 1] = (n % 10) + '0';
-		i--;
-		n /= 10;
+		s[i--] = (num % 10) + '0';
+		num /= 10;
 	}
-	s[a - 1] = '\0';
+	s[len] = '\0';
 	return (s);
 }
