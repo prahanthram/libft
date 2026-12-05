@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:28 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 14:53:29 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/05 16:56:32 by prahan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-static int	count_words(char const *s, char c)
+int	wordcntr(char const *s, char c)
 {
 	int	i;
 	int	count;
@@ -31,7 +31,7 @@ static int	count_words(char const *s, char c)
 	return (count);
 }
 
-static void	free_all(char **a, int count)
+void	freeall(char **a, int count)
 {
 	while (count > 0)
 	{
@@ -41,7 +41,7 @@ static void	free_all(char **a, int count)
 	free(a);
 }
 
-static int	fill(char **a, char const *s, char c)
+int	fill(char **a, char const *s, char c)
 {
 	int	i;
 	int	start;
@@ -60,7 +60,7 @@ static int	fill(char **a, char const *s, char c)
 		{
 			a[count] = ft_substr(s, start, i - start);
 			if (!a[count])
-				return (free_all(a, count), 0);
+				return (freeall(a, count), 0);
 			count++;
 		}
 	}
@@ -76,7 +76,7 @@ char	**ft_split(char const *s, char c)
 	{
 		return (NULL);
 	}
-	a = malloc(sizeof(char *) * (count_words(s, c) + 1));
+	a = malloc(sizeof(char *) * (wordcntr(s, c) + 1));
 	if (!a)
 	{
 		return (NULL);

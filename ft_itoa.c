@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
+/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:04 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 14:53:05 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/05 16:57:07 by prahan           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-static int	num_of_dig(long n)
+int	numofdig(long n)
 {
 	int	count;
 
