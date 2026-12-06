@@ -6,22 +6,28 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:02:04 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 15:06:01 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/06 15:51:19 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
+#include <unistd.h>
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	char	*c;
+	long	nbr;
 
-	c = ft_itoa(n);
-	if (!c)
+	nbr = n;
+	if (nbr < 0)
 	{
-		return ;
+		ft_putchar_fd('-', fd);
+		nbr = -nbr;
 	}
-	ft_putstr_fd(c, fd);
-	free(c);
+	if (nbr >= 10)
+	{
+		ft_putnbr_fd(nbr / 10, fd);
+		ft_putchar_fd((nbr % 10) + '0', fd);
+	}
+	else
+		ft_putchar_fd(nbr + '0', fd);
 }

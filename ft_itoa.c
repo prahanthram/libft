@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
+/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:04 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/05 16:57:07 by prahan           ###   ########.fr       */
+/*   Updated: 2026/12/06 14:53:35 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,7 +38,7 @@ char	*ft_itoa(int n)
 	char	*s;
 
 	num = n;
-	len = num_of_dig(num);
+	len = numofdig(num);
 	s = malloc(sizeof(char) * (len + 1));
 	if (!s)
 		return (NULL);

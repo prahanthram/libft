@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: prahan <prahan@student.42.fr>              +#+  +:+       +#+        */
+/*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:28 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/05 16:56:32 by prahan           ###   ########.fr       */
+/*   Updated: 2026/12/06 14:51:52 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,16 +31,6 @@ int	wordcntr(char const *s, char c)
 	return (count);
 }
 
-void	freeall(char **a, int count)
-{
-	while (count > 0)
-	{
-		count--;
-		free(a[count]);
-	}
-	free(a);
-}
-
 int	fill(char **a, char const *s, char c)
 {
 	int	i;
@@ -59,8 +49,6 @@ int	fill(char **a, char const *s, char c)
 		if (i > start)
 		{
 			a[count] = ft_substr(s, start, i - start);
-			if (!a[count])
-				return (freeall(a, count), 0);
 			count++;
 		}
 	}
