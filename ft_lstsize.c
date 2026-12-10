@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 16:25:09 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/08 16:42:29 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:23:26 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 unsigned int	ft_lstsize(t_list *lst)
 {

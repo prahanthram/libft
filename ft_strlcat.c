@@ -6,7 +6,7 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 18:30:55 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 14:52:12 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:13:05 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ size_t	ft_strlcat(char *dest, const char *src, size_t size)
 	i = 0;
 	j = 0;
 	len = ft_strlen(src);
+	if (!src)
+		return (dest);
 	while (dest[i] != '\0' && i < size)
 	{
 		i++;

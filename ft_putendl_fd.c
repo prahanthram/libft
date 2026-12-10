@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:01:04 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 15:01:39 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:23:34 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 void	ft_putendl_fd(char *s, int fd)
 {

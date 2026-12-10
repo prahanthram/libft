@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 16:43:42 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/06 16:13:57 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:23:19 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 t_list	*ft_lstlast(t_list *lst)
 {

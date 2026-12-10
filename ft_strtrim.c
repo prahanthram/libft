@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:28 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/06 14:54:20 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:23:54 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 char	*ft_strtrim(char const *s1, char const *set)
 {

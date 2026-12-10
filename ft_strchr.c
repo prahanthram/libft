@@ -6,7 +6,7 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 19:01:35 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/11/26 18:53:29 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:12:08 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ char	*ft_strchr(const char *s, int c)
 {
 	int	i;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	while (s[i] != '\0')
 	{

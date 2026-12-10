@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:02:04 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/06 15:51:19 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:22:29 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 void	ft_putnbr_fd(int n, int fd)
 {

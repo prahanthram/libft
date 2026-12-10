@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 11:50:33 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/06 17:40:20 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:23:23 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 t_list	*ft_lstnew(void *content)
 {

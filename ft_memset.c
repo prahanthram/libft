@@ -6,7 +6,7 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 16:16:57 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 14:53:24 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:25:45 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ void	*ft_memset(void *s, int c, size_t n)
 	i = 0;
 	while (i < n)
 	{
-		newptr[i] = (char) c;
+		newptr[i] = (char)c;
 		i++;
 	}
 	return (s);

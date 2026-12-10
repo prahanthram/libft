@@ -6,12 +6,11 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 19:52:48 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/03 14:51:57 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:23:46 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 char	*ft_strdup(const char *s)
 {
@@ -19,6 +18,8 @@ char	*ft_strdup(const char *s)
 	int		len;
 	char	*dup;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	len = ft_strlen(s);
 	dup = malloc(len + 1);

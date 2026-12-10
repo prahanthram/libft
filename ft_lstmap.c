@@ -6,18 +6,17 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 17:16:07 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/08 21:15:47 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:25:15 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*newitem;
 	t_list	*returnlist;
-	void  *newcontent;
+	void	*newcontent;
 
 	if (!lst | !f | !del)
 	{
