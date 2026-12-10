@@ -30,6 +30,17 @@ static int	wordcntr(char const *s, char c)
 	return (count);
 }
 
+static int	free_all(char **a, int count)
+{
+	while (count > 0)
+	{
+		count--;
+		free(a[count]);
+	}
+	free(a);
+	return (0);
+}
+
 static int	fill(char **a, char const *s, char c)
 {
 	int	i;
@@ -48,6 +59,8 @@ static int	fill(char **a, char const *s, char c)
 		if (i > start)
 		{
 			a[count] = ft_substr(s, start, i - start);
+			if (!a[count])
+				return (free_all(a, count));
 			count++;
 		}
 	}
