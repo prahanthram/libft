@@ -6,13 +6,13 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:28 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/10 18:23:42 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:31:40 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	wordcntr(char const *s, char c)
+static int	wordcntr(char const *s, char c)
 {
 	int	i;
 	int	count;
@@ -30,7 +30,7 @@ int	wordcntr(char const *s, char c)
 	return (count);
 }
 
-int	fill(char **a, char const *s, char c)
+static int	fill(char **a, char const *s, char c)
 {
 	int	i;
 	int	start;

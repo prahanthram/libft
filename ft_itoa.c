@@ -6,13 +6,13 @@
 /*   By: psubbiah <psubbiah@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:53:04 by psubbiah          #+#    #+#             */
-/*   Updated: 2026/12/10 18:22:48 by psubbiah         ###   ########.fr       */
+/*   Updated: 2026/12/10 18:32:01 by psubbiah         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	numofdig(long n)
+static int	numofdig(long n)
 {
 	int	count;
 
